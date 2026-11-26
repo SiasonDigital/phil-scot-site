@@ -1021,6 +1021,8 @@ footer.closing.g2 > .wrap { grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
 .closing__links { display: grid; gap: var(--s-7); }
 .closing__links > .footer__legal { margin-top: 0; }
 .closing__links .footer__lede { font-size: var(--t-lead); max-width: 30ch; }
+.footer__lede a { text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+.footer__lede a:hover { color: var(--action); }
 /* a phone: a close with a photograph takes a screen of its own (the photograph fills what the words
    leave) and the links the next; a close in type stays one screen with its links */
 @media (max-width: 639px) {
